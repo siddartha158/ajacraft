@@ -1,0 +1,234 @@
+.left-box {
+  width: 420px;
+  flex-shrink: 0;
+  height: 95vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e3e9f2;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(30, 60, 110, 0.12),
+    0 2px 6px rgba(30, 60, 110, 0.06);
+  overflow: hidden;
+  font-family: "Segoe UI", Inter, Roboto, Arial, sans-serif;
+}
+
+.left-head {
+  flex-shrink: 0;
+  padding: 18px 20px 16px;
+  background: linear-gradient(135deg, #1f5fa3 0%, #2e75b7 55%, #4a93d6 100%);
+  box-shadow: 0 4px 14px rgba(31, 95, 163, 0.25);
+  position: relative;
+  z-index: 2;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.brand-logo {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.left-box h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.brand-sub {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.8);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 11px 8px;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+.btn.primary {
+  background: #ffffff;
+  color: #1f5fa3;
+  border-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:not(.primary):hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.btn.primary:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.left-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 16px 24px;
+  background: #f6f9fd;
+  scrollbar-width: thin;
+  scrollbar-color: #b9cde4 transparent;
+}
+
+.left-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.left-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.left-body::-webkit-scrollbar-thumb {
+  background: #b9cde4;
+  border-radius: 10px;
+}
+
+.left-body::-webkit-scrollbar-thumb:hover {
+  background: #8fb1d6;
+}
+
+.hint {
+  font-size: 12.5px;
+  color: #4a5a70;
+  background: linear-gradient(135deg, #eaf3fd 0%, #f3f8fe 100%);
+  border: 1px solid #d3e4f6;
+  border-left: 4px solid #2e75b7;
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  line-height: 1.55;
+}
+
+.hint b {
+  color: #1f5fa3;
+}
+
+.form-card {
+  background: #ffffff;
+  border: 1px solid #e3ebf5;
+  border-radius: 16px;
+  padding: 14px 14px 6px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 8px rgba(30, 60, 110, 0.05);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.form-card:hover,
+.form-card:focus-within {
+  border-color: #c5daf0;
+  box-shadow: 0 6px 18px rgba(46, 117, 183, 0.12);
+}
+
+.left-box h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #1f5fa3;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  margin: 0 0 12px;
+  padding: 0;
+  border-bottom: none;
+}
+
+.left-box h3::before {
+  content: "";
+  width: 4px;
+  height: 14px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #4a93d6, #1f5fa3);
+}
+
+.left-box input,
+.left-box textarea {
+  display: block;
+  width: 100%;
+  padding: 11px 14px;
+  margin-bottom: 10px;
+  border: 1.5px solid #dbe5f1;
+  border-radius: 12px;
+  background: #fbfdff;
+  color: #1f2a3a;
+  font-family: inherit;
+  font-size: 13.5px;
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+.left-box input::placeholder,
+.left-box textarea::placeholder {
+  color: #94a3b8;
+}
+
+.left-box input:hover,
+.left-box textarea:hover {
+  border-color: #b7cde6;
+}
+
+.left-box input:focus,
+.left-box textarea:focus {
+  border-color: #2e75b7;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(46, 117, 183, 0.15);
+}
+
+.left-box textarea {
+  height: 90px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.left-box textarea.tall {
+  height: 130px;
+}

@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  display: flex;
+  gap: 25px;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+@page {
+  size: letter;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    background: white;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .left-box {
+    display: none;
+  }
+
+  .container {
+    display: block;
+    padding: 0;
+    gap: 0;
+  }
+
+  .right-box {
+    display: block;
+    height: auto;
+    overflow: visible;
+    background: white;
+    border: none;
+    padding: 0;
+  }
+
+  .resume-page {
+    box-shadow: none;
+    margin: 0;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
